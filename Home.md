@@ -11,6 +11,7 @@ Start docker
 In docker
 
 `source /usr/bin/VOTCARC.bash`
+
 `sudo apt install jmol`
 
 
